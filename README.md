@@ -41,3 +41,10 @@ I clearly document the scope of each project. Rule-based tools are identified as
 It includes all project demos, source repositories, role-to-project mapping, skills demonstrated and limitations.
 
 [Browse my GitHub repositories](https://github.com/trinitysege?tab=repositories)
+
+## Contact
+
+**Email:** [segunoyeyiolas@gmail.com](mailto:segunoyeyiolas@gmail.com)  
+**GitHub:** [github.com/trinitysege](https://github.com/trinitysege)
+
+For job opportunities, freelance projects, collaborations and professional enquiries, please feel free to contact me.
