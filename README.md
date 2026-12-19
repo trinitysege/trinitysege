@@ -13,13 +13,15 @@ My core professional focus is **AI data quality, annotation QA and AI/search eva
 **[SignalBench — integrated AI data-quality workbench](https://github.com/trinitysege/SignalBench)** is my main engineering project: a lightweight Python desktop application, REST API and shared evaluation core.
 
 It now demonstrates:
-- Inter-annotator agreement with Cohen's and Fleiss' kappa.
-- Raw agreement, Wilson intervals, per-class precision/recall/F1 and confusion matrices.
-- Reproducible Naive Bayes evaluation against a majority-class baseline.
-- Dataset fingerprints, immutable versions and a local SQLite experiment registry.
-- Annotation support, response evaluation, search ranking metrics, transcript QA, moderation triage, chatbot tests and workflow analytics.
+- **Annotation agreement:** nominal and weighted Cohen's kappa, Fleiss' kappa, raw agreement and class prevalence.
+- **Statistical validation:** Wilson intervals, per-class precision/recall/F1, confusion matrices and paired-bootstrap macro-F1 intervals.
+- **Dataset integrity:** group-aware splitting, group-overlap checks, exact duplicates and bounded near-duplicate diagnostics.
+- **Human adjudication:** disagreement queues, final reviewer decisions, rationale and decision history.
+- **Reproducible experiments:** Naive Bayes versus majority baseline, content fingerprints, immutable dataset versions and SQLite experiment history.
+- **Desktop + REST + CLI:** agreement, benchmark and adjudication workflows are accessible from the desktop workbench and API/CLI.
+- **Resource-aware engineering:** local SQLite, request limits, privacy-aware event logs, and no required GPU or local LLM.
 
-**Engineering evidence:** [source and setup](https://github.com/trinitysege/SignalBench) · [benchmark protocol](https://github.com/trinitysege/SignalBench/blob/main/docs/BENCHMARK_PROTOCOL.md) · [architecture](https://github.com/trinitysege/SignalBench/blob/main/docs/ARCHITECTURE.md) · [tests](https://github.com/trinitysege/SignalBench/tree/main/tests) · [roadmap](https://github.com/trinitysege/SignalBench/blob/main/ROADMAP.md)
+**Engineering evidence:** [source and setup](https://github.com/trinitysege/SignalBench) · [benchmark protocol](https://github.com/trinitysege/SignalBench/blob/main/docs/BENCHMARK_PROTOCOL.md) · [architecture](https://github.com/trinitysege/SignalBench/blob/main/docs/ARCHITECTURE.md) · [release checklist](https://github.com/trinitysege/SignalBench/blob/main/docs/RELEASE_CHECKLIST.md) · [0.3 milestone notes](https://github.com/trinitysege/SignalBench/blob/main/docs/releases/v0.3.0.md) · [tests](https://github.com/trinitysege/SignalBench/tree/main/tests) · [roadmap](https://github.com/trinitysege/SignalBench/blob/main/ROADMAP.md)
 
 The deterministic core is designed for an 8 GB RAM laptop and does not require a local LLM or GPU. Sample datasets are synthetic; heuristic checks are not presented as semantic truth or production policy.
 
